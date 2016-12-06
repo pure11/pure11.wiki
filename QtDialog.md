@@ -54,17 +54,3 @@ namespace Main {
   }
 }
 ```
-* CMakeLists.txt
-```CMake
-cmake_minimum_required (VERSION 3.0)
-project (Main)
-file (GLOB_RECURSE SRCS *.cc)
-file (GLOB_RECURSE HDRS *.hh)
-add_executable (Main ${SRCS} ${HDRS})
-include_directories (${CMAKE_CURRENT_SOURCE_DIR})
-set (CMAKE_CXX_FLAGS ${CMAKE_CXX_FLAGS} "-std=c++11 -DDEBUG")
-
-set (CMAKE_PREFIX_PATH "/opt/Qt5.5.0/5.5/clang_64")
-find_package(Qt5Widgets)
-target_link_libraries(Main Qt5::Widgets)
-```
