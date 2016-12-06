@@ -5,7 +5,7 @@ PureScript types that map to C/C++ primitive types — booleans, integers, float
 * Reference counting via the C++11 standard library's [`std::shared_ptr`](http://en.cppreference.com/w/cpp/memory/shared_ptr) (the default)
 * [The Boehm-Demers-Weiser Garbage Collector](http://hboehm.info/gc/) (requires installation of the appropriate library for the compiler target [[see installation instructions](https://github.com/andyarvanitis/pure11#getting-started)])
 
-You can make this choice when you compile your program ([instructions](https://github.com/andyarvanitis/pure11#getting-started)). It doesn't affect PureScript source or generated intermediate (C++11) code; it only affects the resulting binaries and "mode" of the runtime. In general, using reference counting instead of the garbage collector can cause your code to run more slowly. However, you might want to use it if the BDW GC is not available on your system or if you understand the tradeoffs and your needs require or favor it.
+You can make this choice when you compile your program ([instructions](https://github.com/andyarvanitis/pure11#getting-started)). It doesn't affect PureScript source or generated intermediate (C++11) code; it only affects the resulting binaries and "mode" of the runtime. You might be able to get a runtime speed boost by using the BDW garbage collector, but make sure you understand the implications of using it with other code and libraries.
 
 ### Automatic memory management and the FFI
 
