@@ -1,3 +1,4 @@
+* ["Official" packages that contain C++ FFI implementations](https://github.com/pure11?utf8=%E2%9C%93&q=purescript-%20in%3Aname%20sort%3Aupdated&type=&language=)
 * [Using standard math library (functions with only one parameter)](FFI_math)
 * [Simple HTTP client](FFI_HTTP_client)
 * [Qt app/dialog](QtDialog)
