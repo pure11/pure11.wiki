@@ -13,7 +13,7 @@ module Main where
 
   logUserSelection :: Int -> ConsoleEff
   logUserSelection code = do
-    log $ "User selection code is " ++ show code
+    log $ "User selection code is " <> show code
 
   main = do
     log "Starting Qt application..."
